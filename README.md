@@ -1,1 +1,1 @@
-# lab0004
+#include<stdio.h>
